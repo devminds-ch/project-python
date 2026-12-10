@@ -11,7 +11,7 @@ jobs:
   build-doc:
     runs-on: ubuntu-latest
     container:
-      image: "ghcr.io/astral-sh/uv:python3.13-trixie@sha256:e7fe543c7e58364a9d051fb639a972e4eefcda9ac175daac717aec35d8819b1d"
+      image: "ghcr.io/astral-sh/uv:python3.13-trixie@sha256:9c7b4de164e050fb3a4c49f2984123f68ef20b0c87dcffb30b53221466f0e885"
     steps:
       - name: Checkout code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -33,7 +33,7 @@ jobs:
   build-app:
     runs-on: ubuntu-latest
     container:
-      image: "ghcr.io/astral-sh/uv:python3.13-trixie@sha256:e7fe543c7e58364a9d051fb639a972e4eefcda9ac175daac717aec35d8819b1d"
+      image: "ghcr.io/astral-sh/uv:python3.13-trixie@sha256:9c7b4de164e050fb3a4c49f2984123f68ef20b0c87dcffb30b53221466f0e885"
     steps:
       - name: Checkout code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -55,7 +55,7 @@ jobs:
   test-app:
     runs-on: ubuntu-latest
     container:
-      image: "ghcr.io/astral-sh/uv:python3.13-trixie@sha256:e7fe543c7e58364a9d051fb639a972e4eefcda9ac175daac717aec35d8819b1d"
+      image: "ghcr.io/astral-sh/uv:python3.13-trixie@sha256:9c7b4de164e050fb3a4c49f2984123f68ef20b0c87dcffb30b53221466f0e885"
     steps:
       - name: Checkout code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
